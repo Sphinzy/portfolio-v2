@@ -4,7 +4,7 @@ import { RouterLink, useRoute } from "vue-router";
 import { Sun, Moon, Menu, X, Box, Languages } from "lucide-vue-next";
 import { useTheme } from "@/composables/useTheme";
 import { useLanguage } from "@/composables/useLanguage";
-import logo from "@/assets/images/logo.png";
+import logo from "@/assets/images/logo.PNG";
 const props = defineProps({
   brand: {
     type: String,
