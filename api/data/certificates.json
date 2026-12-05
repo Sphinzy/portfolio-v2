@@ -1,0 +1,106 @@
+{
+  "certificates": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Full Stack Web Development Training Program",
+        "kh": "វិញ្ញាបនបត្របញ្ចប់វគ្គ Full Stack Web Development"
+      },
+      "organization": {
+        "en": "ANT Technology Training Center",
+        "kh": "មជ្ឈមណ្ឌលបណ្តុះបណ្តាលបច្ចេកវិទ្យា ANT"
+      },
+      "date": "25 Jul 2026",
+      "image": "/src/assets/images/ant-web-full-stack.jpg",
+      "description": {
+        "en": "Awarded to Chum Satsya for successfully completing the Full Stack Web Development Training Program at ANT Technology Training Center, demonstrating practical skills in frontend and backend engineering.",
+        "kh": "ប្រគល់ជូន ជុំ សត្យា ចំពោះការបញ្ចប់កម្មវិធីបណ្តុះបណ្តាល Full Stack Web Development នៅមជ្ឈមណ្ឌល ANT ដោយជោគជ័យ ជាមួយនឹងជំនាញជាក់ស្តែងទាំង Frontend និង Backend។"
+      }
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Web Design Training Program",
+        "kh": "វិញ្ញាបនបត្របញ្ចប់វគ្គ Web Design"
+      },
+      "organization": {
+        "en": "ANT Technology Training Center",
+        "kh": "មជ្ឈមណ្ឌលបណ្តុះបណ្តាលបច្ចេកវិទ្យា ANT"
+      },
+      "date": "14 Oct 2025",
+      "image": "/src/assets/images/ant-web-design.JPG",
+      "description": {
+        "en": "Awarded to Chum Satsya for completing the Web Design program at ANT Technology Training Center with strong UI structure, responsive layout, and styling fundamentals.",
+        "kh": "ប្រគល់ជូន ជុំ សត្យា ចំពោះការបញ្ចប់វគ្គសិក្សា Web Design នៅមជ្ឈមណ្ឌល ANT ជាមួយជំនាញរចនាគេហទំព័រ និងការរៀបចំប្លង់ឆ្លើយតបគ្រប់អេក្រង់។"
+      }
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Web Design Academic Transcript",
+        "kh": "ព្រឹត្តិបត្រពិន្ទុកម្មវិធី Web Design"
+      },
+      "organization": {
+        "en": "ANT Technology Training Center",
+        "kh": "មជ្ឈមណ្ឌលបណ្តុះបណ្តាលបច្ចេកវិទ្យា ANT"
+      },
+      "date": "14 Oct 2025",
+      "image": "/src/assets/images/ant-trainscritp.PNG",
+      "description": {
+        "en": "Official transcript recognizing Chum Satsya's dedication, creativity, and completion of all coursework in the Web Design Training Program at ANT Technology Training Center.",
+        "kh": "ព្រឹត្តិបត្រពិន្ទុបញ្ជាក់ពីការខិតខំប្រឹងប្រែង ភាពច្នៃប្រឌិត និងការបញ្ចប់មុខវិជ្ជាទាំងអស់ក្នុងកម្មវិធី Web Design នៅមជ្ឈមណ្ឌល ANT។"
+      }
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "FrontEnd Development Certificate",
+        "kh": "វិញ្ញាបនបត្រអភិវឌ្ឍន៍ FrontEnd"
+      },
+      "organization": {
+        "en": "ETEC Center",
+        "kh": "មជ្ឈមណ្ឌល ETEC"
+      },
+      "date": "15 Jan 2025",
+      "image": "/src/assets/images/etec-frontend.JPG",
+      "description": {
+        "en": "Awarded to Chum Satsya for successfully completing FrontEnd Web Development training at ETEC Center.",
+        "kh": "ប្រគល់ជូន ជុំ សត្យា ចំពោះការបញ្ចប់វគ្គបណ្តុះបណ្តាល FrontEnd Development នៅមជ្ឈមណ្ឌល ETEC ដោយជោគជ័យ។"
+      }
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Programming Fundamentals Certificate",
+        "kh": "វិញ្ញាបនបត្រមូលដ្ឋានគ្រឹះសរសេរកម្មវិធី"
+      },
+      "organization": {
+        "en": "ETEC Center",
+        "kh": "មជ្ឈមណ្ឌល ETEC"
+      },
+      "date": "14 Oct 2024",
+      "image": "/src/assets/images/etec-basic.JPG",
+      "description": {
+        "en": "Awarded to Chum Satsya for successfully completing Programming Fundamentals at ETEC Center.",
+        "kh": "ប្រគល់ជូន ជុំ សត្យា ចំពោះការបញ្ចប់វគ្គមូលដ្ឋានគ្រឹះសរសេរកម្មវិធី នៅមជ្ឈមណ្ឌល ETEC ដោយជោគជ័យ។"
+      }
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "API Society Achievement Certificate",
+        "kh": "វិញ្ញាបនបត្រសមិទ្ធផល Society From API"
+      },
+      "organization": {
+        "en": "API Society",
+        "kh": "API Society"
+      },
+      "date": "11 Oct 2024",
+      "image": "/src/assets/images/API.JPG",
+      "description": {
+        "en": "Awarded to Chum Satsya for participating and successfully completing the Society program from API.",
+        "kh": "ប្រគល់ជូន ជុំ សត្យា ចំពោះការចូលរួម និងបញ្ចប់កម្មវិធី Society From API ដោយជោគជ័យ។"
+      }
+    }
+  ]
+}

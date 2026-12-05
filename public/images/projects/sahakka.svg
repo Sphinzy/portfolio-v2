@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#091022" />
+      <stop offset="100%" stop-color="#1b153a" />
+    </linearGradient>
+    <linearGradient id="acc2" x1="120" y1="120" x2="660" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)" />
+  <circle cx="620" cy="390" r="170" fill="#a855f7" opacity="0.14" />
+  <circle cx="180" cy="110" r="140" fill="#22d3ee" opacity="0.1" />
+  <rect x="115" y="98" width="170" height="304" rx="18" fill="rgba(15,23,42,0.85)" stroke="rgba(148,163,184,0.25)" />
+  <rect x="305" y="98" width="180" height="304" rx="18" fill="rgba(15,23,42,0.85)" stroke="rgba(99,102,241,0.45)" />
+  <rect x="505" y="98" width="180" height="304" rx="18" fill="rgba(15,23,42,0.85)" stroke="rgba(148,163,184,0.25)" />
+  <rect x="138" y="130" width="124" height="56" rx="12" fill="rgba(34,211,238,0.16)" />
+  <rect x="138" y="202" width="124" height="56" rx="12" fill="rgba(148,163,184,0.12)" />
+  <rect x="328" y="130" width="134" height="72" rx="12" fill="url(#acc2)" opacity="0.82" />
+  <rect x="328" y="218" width="134" height="62" rx="12" fill="rgba(168,85,247,0.16)" />
+  <rect x="528" y="130" width="134" height="56" rx="12" fill="rgba(34,197,94,0.18)" stroke="rgba(34,197,94,0.4)" />
+  <rect x="528" y="202" width="134" height="56" rx="12" fill="rgba(148,163,184,0.12)" />
+  <text x="115" y="72" fill="#94a3b8" font-family="Poppins, sans-serif" font-size="18" font-weight="600" letter-spacing="2">SAHAKKA · WORKSPACE &amp; TASKS</text>
+</svg>

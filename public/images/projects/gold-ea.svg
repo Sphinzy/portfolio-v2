@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d111e" />
+      <stop offset="100%" stop-color="#221b12" />
+    </linearGradient>
+    <linearGradient id="gold" x1="250" y1="140" x2="550" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg4)" />
+  <circle cx="400" cy="250" r="150" fill="#f59e0b" opacity="0.12" />
+  <polygon points="400,115 530,190 530,320 400,395 270,320 270,190" fill="rgba(245,158,11,0.12)" stroke="url(#gold)" stroke-width="3" />
+  <rect x="315" y="210" width="24" height="90" rx="4" fill="#22c55e" />
+  <rect x="355" y="185" width="24" height="115" rx="4" fill="#22c55e" />
+  <rect x="395" y="230" width="24" height="75" rx="4" fill="#ef4444" />
+  <rect x="435" y="165" width="24" height="135" rx="4" fill="url(#gold)" />
+  <rect x="475" y="195" width="24" height="95" rx="4" fill="#22c55e" />
+  <text x="130" y="70" fill="#cbd5e1" font-family="Poppins, sans-serif" font-size="18" font-weight="600" letter-spacing="2">MT5 · MQL5 · XAUUSD SCALPING EA</text>
+</svg>

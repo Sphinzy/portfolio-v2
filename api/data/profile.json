@@ -1,0 +1,149 @@
+{
+  "name": {
+    "en": "Chum Satsya",
+    "kh": "ជុំ សត្យា"
+  },
+  "brand": "SATSYA.DEV",
+  "profession": {
+    "en": "Web Developer & Full Stack Developer",
+    "kh": "អ្នកអភិវឌ្ឍន៍គេហទំព័រ និងប្រព័ន្ធ Full Stack"
+  },
+  "availability": {
+    "en": "Open to internships & web development roles",
+    "kh": "បើកទទួលឱកាសហាត់ការ និងការងារអភិវឌ្ឍន៍គេហទំព័រ"
+  },
+  "location": {
+    "en": "Phnom Penh, Cambodia",
+    "kh": "រាជធានីភ្នំពេញ ប្រទេសកម្ពុជា"
+  },
+  "headline": {
+    "start": {
+      "en": "Building",
+      "kh": "បង្កើត"
+    },
+    "accent": {
+      "en": "meaningful web experiences",
+      "kh": "បទពិសោធន៍គេហទំព័រដ៏មានអត្ថន័យ"
+    },
+    "end": {
+      "en": "through code.",
+      "kh": "តាមរយៈកូដ។"
+    }
+  },
+  "shortIntro": {
+    "en": "a Web Developer and fourth-year Computer Studies student at Norton University. I have a background in Full Stack Web Development from ANT Technology Training Center, where I developed my skills in building responsive user interfaces, RESTful APIs, and database-driven applications.",
+    "kh": "ជាអ្នកអភិវឌ្ឍន៍គេហទំព័រ និងជានិស្សិតឆ្នាំទី៤ ផ្នែកវិទ្យាសាស្ត្រកុំព្យូទ័រនៅសាកលវិទ្យាល័យន័រតុន។ ខ្ញុំមានមូលដ្ឋានគ្រឹះផ្នែក Full Stack Web Development ពីមជ្ឈមណ្ឌល ANT Technology Training Center ដែលបានបណ្តុះបណ្តាលជំនាញក្នុងការបង្កើតចំណុចប្រទាក់អ្នកប្រើឆ្លើយតបគ្រប់អេក្រង់ RESTful API និងកម្មវិធីភ្ជាប់មូលដ្ឋានទិន្នន័យ។"
+  },
+  "shortIntroExtra": {
+    "en": "I enjoy turning ideas into practical web solutions, learning new technologies, and improving my development skills through hands-on projects.",
+    "kh": "ខ្ញុំចូលចិត្តបម្លែងគំនិតទៅជាដំណោះស្រាយគេហទំព័រជាក់ស្តែង សិក្សាបច្ចេកវិទ្យាថ្មីៗ និងពង្រឹងជំនាញអភិវឌ្ឍន៍តាមរយៈគម្រោងអនុវត្តផ្ទាល់។"
+  },
+  "detailedIntro": [
+    {
+      "en": "I am a passionate Web Developer and Computer Studies student with experience in building modern, responsive, and user-friendly web applications. I enjoy developing both frontend and backend systems, designing RESTful APIs, working with databases, and solving real-world technical problems.",
+      "kh": "ខ្ញុំជាអ្នកអភិវឌ្ឍន៍គេហទំព័រ និងជានិស្សិតផ្នែកសិក្សាកុំព្យូទ័រ ដែលមានចំណង់ចំណូលចិត្តក្នុងការបង្កើតកម្មវិធីគេហទំព័រទំនើប ងាយស្រួលប្រើ និងឆ្លើយតបគ្រប់ទំហំអេក្រង់។ ខ្ញុំចូលចិត្តអភិវឌ្ឍទាំងប្រព័ន្ធ Frontend និង Backend ការរចនា RESTful API ការគ្រប់គ្រងមូលដ្ឋានទិន្នន័យ និងការដោះស្រាយបញ្ហាបច្ចេកទេសជាក់ស្តែង។"
+    },
+    {
+      "en": "I am continuously improving my development skills and looking for opportunities to gain professional experience, collaborate with development teams, and contribute to real-world software projects.",
+      "kh": "ខ្ញុំតែងតែអភិវឌ្ឍជំនាញសរសេរកម្មវិធីរបស់ខ្លួនជាបន្តបន្ទាប់ ហើយកំពុងស្វែងរកឱកាសដើម្បីទទួលបានបទពិសោធន៍វិជ្ជាជីវៈ សហការជាមួយក្រុមអ្នកអភិវឌ្ឍន៍ និងចូលរួមចំណែកក្នុងគម្រោងសូហ្វវែរជាក់ស្តែង។"
+    }
+  ],
+  "education": [
+    {
+      "degree": {
+        "en": "Bachelor of Computer Studies",
+        "kh": "បរិញ្ញាបត្រ វិទ្យាសាស្ត្រកុំព្យូទ័រ (Computer Studies)"
+      },
+      "institution": {
+        "en": "Norton University, Phnom Penh, Cambodia",
+        "kh": "សាកលវិទ្យាល័យន័រតុន រាជធានីភ្នំពេញ ប្រទេសកម្ពុជា"
+      },
+      "period": {
+        "en": "Fourth Year (Current)",
+        "kh": "ឆ្នាំទី ៤ (កំពុងសិក្សា)"
+      },
+      "summary": {
+        "en": "Studying software engineering, database design, algorithms, web application architecture, and collaborative team projects.",
+        "kh": "សិក្សាអំពីវិស្វកម្មសូហ្វវែរ ការរចនាមូលដ្ឋានទិន្នន័យ ក្បួនដោះស្រាយ ស្ថាបត្យកម្មកម្មវិធីគេហទំព័រ និងគម្រោងការងារជាក្រុម។"
+      }
+    },
+    {
+      "degree": {
+        "en": "Web Design & Web Full Stack Development",
+        "kh": "ការរចនាគេហទំព័រ និងការអភិវឌ្ឍន៍គេហទំព័រ Full Stack"
+      },
+      "institution": {
+        "en": "ANT Technology Training Center",
+        "kh": "មជ្ឈមណ្ឌលបណ្តុះបណ្តាលបច្ចេកវិទ្យា ANT"
+      },
+      "period": {
+        "en": "2025 — 2026",
+        "kh": "២០២៥ — ២០២៦"
+      },
+      "summary": {
+        "en": "Completed hands-on intensive training covering modern responsive UI design, JavaScript, Vue.js, Node.js, Express.js, REST APIs, and MySQL.",
+        "kh": "បានបញ្ចប់វគ្គបណ្តុះបណ្តាលជាក់ស្តែងលើការរចនា UI ទំនើប, JavaScript, Vue.js, Node.js, Express.js, REST API និង MySQL។"
+      }
+    }
+  ],
+  "interests": [
+    {
+      "en": "Frontend Development",
+      "kh": "ការអភិវឌ្ឍន៍ Frontend"
+    },
+    {
+      "en": "Backend Development",
+      "kh": "ការអភិវឌ្ឍន៍ Backend"
+    },
+    {
+      "en": "Full Stack Development",
+      "kh": "ការអភិវឌ្ឍន៍ Full Stack"
+    },
+    {
+      "en": "REST API Development",
+      "kh": "ការអភិវឌ្ឍន៍ REST API"
+    },
+    {
+      "en": "Database Design",
+      "kh": "ការរចនាមូលដ្ឋានទិន្នន័យ"
+    },
+    {
+      "en": "Web Application Development",
+      "kh": "ការអភិវឌ្ឍន៍កម្មវិធីគេហទំព័រ"
+    },
+    {
+      "en": "UI/UX Design",
+      "kh": "ការរចនា UI/UX"
+    }
+  ],
+  "careerGoals": {
+    "en": "Seeking a Web Developer or Full Stack Developer internship / junior role where I can contribute to production web applications, deepen my backend architecture skills with Node.js and Express.js, and grow alongside an experienced engineering team.",
+    "kh": "ស្វែងរកឱកាសហាត់ការ ឬតួនាទីជា Web Developer / Full Stack Developer ដើម្បីចូលរួមបង្កើតកម្មវិធីគេហទំព័រជាក់ស្តែង ពង្រឹងជំនាញ Backend ជាមួយ Node.js និង Express.js និងអភិវឌ្ឍខ្លួនជាមួយក្រុមវិស្វករដែលមានបទពិសោធន៍។"
+  },
+  "stats": [
+    {
+      "value": "4th",
+      "label": {
+        "en": "Year Computer Studies",
+        "kh": "និស្សិតឆ្នាំទី៤ កុំព្យូទ័រ"
+      }
+    },
+    {
+      "value": "7+",
+      "label": {
+        "en": "Built Projects",
+        "kh": "គម្រោងដែលបានបង្កើត"
+      }
+    },
+    {
+      "value": "6",
+      "label": {
+        "en": "Verified Certificates",
+        "kh": "វិញ្ញាបនបត្របញ្ជាក់"
+      }
+    }
+  ],
+  "avatarImage": "/src/assets/images/profile/profile-avatar.png",
+  "portfolioUrl": "https://satsya.pages.dev",
+  "cvUrl": "/api/files/Chum_Satsya_Web_Developer.pdf"
+}

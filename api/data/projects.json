@@ -1,0 +1,229 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "slug": "mini-mart-inventory-management-system",
+      "category": "Full Stack",
+      "year": "2026",
+      "featured": true,
+      "title": {
+        "en": "Mini Mart Inventory Management System",
+        "kh": "ប្រព័ន្ធគ្រប់គ្រងស្តុក និងការលក់ហាងមីនីម៉ាត"
+      },
+      "role": {
+        "en": "Full Stack & Database Developer",
+        "kh": "អ្នកអភិវឌ្ឍន៍ Full Stack និងមូលដ្ឋានទិន្នន័យ"
+      },
+      "description": {
+        "en": "A complete retail management system featuring inventory tracking, Point of Sale (POS), barcode product lookup, purchase and sales workflows, and MySQL reporting.",
+        "kh": "ប្រព័ន្ធគ្រប់គ្រងហាងលក់ទំនិញពេញលេញ ដែលរួមមានការគ្រប់គ្រងស្តុក ប្រព័ន្ធលក់ POS ការគ្រប់គ្រងទំនិញ និងបាកូដ ការទិញ-លក់ និងរបាយការណ៍ជាមួយ MySQL។"
+      },
+      "details": {
+        "en": "Designed to streamline daily mini-mart operations with fast Point of Sale checkout, real-time stock level updates, barcode product management, supplier purchase records, sales history, and automated inventory and revenue reports backed by a structured MySQL relational database.",
+        "kh": "ត្រូវបានរចនាឡើងដើម្បីសម្រួលដំណើរការប្រចាំថ្ងៃរបស់ហាងមីនីម៉ាត ដោយមានប្រព័ន្ធគិតលុយ POS រហ័ស ការតាមដានស្តុកទំនិញជាក់ស្តែង ការគ្រប់គ្រងបាកូដទំនិញ កំណត់ត្រាការបញ្ជាទិញ ប្រវត្តិការលក់ និងរបាយការណ៍ស្តុក-ចំណូលជាមួយមូលដ្ឋានទិន្នន័យ MySQL។"
+      },
+      "highlights": [
+        { "en": "Point of Sale (POS) checkout & invoice workflow", "kh": "ប្រព័ន្ធគិតលុយ POS និងការចេញវិក្កយបត្រ" },
+        { "en": "Product catalog & barcode management", "kh": "ការគ្រប់គ្រងបញ្ជីទំនិញ និងបាកូដ" },
+        { "en": "Purchase orders, stock-in, and sales tracking", "kh": "ការគ្រប់គ្រងការទិញចូល ស្តុក និងការលក់" },
+        { "en": "Inventory & sales analytics reports on MySQL", "kh": "របាយការណ៍ស្តុក និងការលក់លើ MySQL" }
+      ],
+      "technologies": ["Vue.js", "Node.js", "Express.js", "MySQL", "POS", "REST API"],
+      "image": "/images/projects/mini-mart.svg",
+      "github": "",
+      "demo": ""
+    },
+    {
+      "id": 2,
+      "slug": "sahakka-workspace-collaboration",
+      "category": "Full Stack",
+      "year": "2026",
+      "featured": true,
+      "title": {
+        "en": "Sahakka – Smart Task Management & Workspace Collaboration System",
+        "kh": "Sahakka – ប្រព័ន្ធគ្រប់គ្រងភារកិច្ច និងសហការការងារឆ្លាតវៃ"
+      },
+      "role": {
+        "en": "Full Stack Developer",
+        "kh": "អ្នកអភិវឌ្ឍន៍ Full Stack"
+      },
+      "description": {
+        "en": "Full-stack task management and workspace collaboration platform built with Vue.js, Node.js, Express.js, MySQL, and RESTful API integration.",
+        "kh": "ប្រព័ន្ធគ្រប់គ្រងភារកិច្ច និងសហការការងារជាក្រុមពេញលេញ ដែលអភិវឌ្ឍដោយប្រើ Vue.js, Node.js, Express.js, MySQL និង RESTful API។"
+      },
+      "details": {
+        "en": "A collaborative project management system engineered to boost team productivity through structured workspaces, teams, role-based permissions, task tracking, document collaboration, submissions, activity logs, and analytics dashboards powered by RESTful APIs.",
+        "kh": "ប្រព័ន្ធគ្រប់គ្រងគម្រោងសម្រាប់បង្កើនផលិតភាពក្រុមការងារ រួមមានការគ្រប់គ្រង Workspace, ក្រុមការងារ សិទ្ធិប្រើប្រាស់តាមតួនាទី ការតាមដានភារកិច្ច ឯកសារ ការដាក់ស្នើការងារ កំណត់ហេតុសកម្មភាព និងផ្ទាំងវិភាគទិន្នន័យ។"
+      },
+      "highlights": [
+        { "en": "Workspace, team, and member management", "kh": "ការគ្រប់គ្រង Workspace ក្រុម និងសមាជិក" },
+        { "en": "Task lifecycle tracking, submissions & feedback", "kh": "ការតាមដានភារកិច្ច ការដាក់ស្នើ និងមតិយោបល់" },
+        { "en": "Vue.js frontend integrated with Node.js/Express REST APIs", "kh": "Frontend Vue.js ភ្ជាប់ជាមួយ REST API របស់ Node.js/Express" },
+        { "en": "Relational MySQL database & role-based permissions", "kh": "មូលដ្ឋានទិន្នន័យ MySQL និងការកំណត់សិទ្ធិអ្នកប្រើប្រាស់" }
+      ],
+      "technologies": ["Vue.js", "Node.js", "Express.js", "MySQL", "REST API"],
+      "image": "/src/assets/images/sahakka.png",
+      "github": "",
+      "demo": "https://sahakkafront.genz.linkpc.net/"
+    },
+    {
+      "id": 3,
+      "slug": "smc-telegram-signal-bot",
+      "category": "Automation & Bots",
+      "year": "2026",
+      "featured": true,
+      "title": {
+        "en": "SMC Telegram Signal Bot",
+        "kh": "ប្រព័ន្ធ Bot ផ្ញើសញ្ញាទីផ្សារ SMC តាម Telegram"
+      },
+      "role": {
+        "en": "Bot Developer & Strategy Logic Implementer",
+        "kh": "អ្នកអភិវឌ្ឍន៍ Bot និងតក្កវិជ្ជាវិភាគទីផ្សារ"
+      },
+      "description": {
+        "en": "Automated XAUUSD market analysis bot using Smart Money Concepts (SMC) to detect market structure, liquidity sweeps, and Fair Value Gaps with instant Telegram alerts.",
+        "kh": "ប្រព័ន្ធ Bot វិភាគទីផ្សារ XAUUSD ដោយស្វ័យប្រវត្តិតាមគោលការណ៍ Smart Money Concepts (SMC) សម្រាប់ស្វែងរករចនាសម្ព័ន្ធទីផ្សារ Liquidity Sweep និង Fair Value Gap ព្រមទាំងផ្ញើសញ្ញាតាម Telegram។"
+      },
+      "details": {
+        "en": "Monitors XAUUSD price action programmatically using Smart Money Concepts rules, identifying Break of Structure (BOS), Change of Character (CHoCH), liquidity sweeps, and Fair Value Gaps (FVG), then dispatches structured setup notifications to Telegram.",
+        "kh": "តាមដានចលនាតម្លៃ XAUUSD ដោយស្វ័យប្រវត្តិតាមលក្ខខណ្ឌ Smart Money Concepts ដើម្បីរកមើល Market Structure (BOS/CHoCH), Liquidity Sweep និង Fair Value Gap (FVG) រួចផ្ញើការជូនដំណឹងតាម Telegram ភ្លាមៗ។"
+      },
+      "highlights": [
+        { "en": "XAUUSD automated Smart Money Concepts analysis", "kh": "ការវិភាគ XAUUSD តាម Smart Money Concepts ដោយស្វ័យប្រវត្តិ" },
+        { "en": "Market structure & liquidity sweep detection", "kh": "ការស្វែងរក Market Structure និង Liquidity Sweep" },
+        { "en": "Fair Value Gap (FVG) zone identification", "kh": "ការកំណត់តំបន់ Fair Value Gap (FVG)" },
+        { "en": "Real-time Telegram Bot signal notifications", "kh": "ការផ្ញើសញ្ញាជូនដំណឹងភ្លាមៗតាម Telegram Bot" }
+      ],
+      "technologies": ["Python", "SMC Analysis", "Telegram Bot API", "XAUUSD"],
+      "image": "/images/projects/smc-bot.svg",
+      "github": "",
+      "demo": ""
+    },
+    {
+      "id": 4,
+      "slug": "automated-gold-trading-ea",
+      "category": "Automation & Bots",
+      "year": "2026",
+      "featured": true,
+      "title": {
+        "en": "Automated Gold Trading EA",
+        "kh": "ប្រព័ន្ធជួញដូរមាសស្វ័យប្រវត្តិ (Gold Trading EA)"
+      },
+      "role": {
+        "en": "MQL5 Developer",
+        "kh": "អ្នកអភិវឌ្ឍន៍ MQL5"
+      },
+      "description": {
+        "en": "MetaTrader 5 Expert Advisor built in MQL5 for automated XAUUSD scalping with disciplined risk management, stop-loss, and take-profit execution.",
+        "kh": "កម្មវិធី Expert Advisor សម្រាប់ MetaTrader 5 សរសេរជា MQL5 សម្រាប់ការជួញដូរមាស XAUUSD ដោយស្វ័យប្រវត្តិ រួមជាមួយការគ្រប់គ្រងហានិភ័យ Stop-Loss និង Take-Profit។"
+      },
+      "details": {
+        "en": "Engineered in MQL5 for MetaTrader 5 to automate XAUUSD scalping execution under strict position sizing rules, dynamic spread checks, and automated stop-loss and take-profit management.",
+        "kh": "អភិវឌ្ឍដោយប្រើ MQL5 លើ MetaTrader 5 ដើម្បីដំណើរការការជួញដូរ XAUUSD Scalping ដោយស្វ័យប្រវត្តិ ជាមួយនឹងការគណនាទំហំហានិភ័យ ការគ្រប់គ្រង Stop-Loss និង Take-Profit យ៉ាងច្បាស់លាស់។"
+      },
+      "highlights": [
+        { "en": "Native MetaTrader 5 Expert Advisor in MQL5", "kh": "អភិវឌ្ឍផ្ទាល់លើ MetaTrader 5 ជាមួយ MQL5" },
+        { "en": "Automated XAUUSD scalping execution logic", "kh": "ប្រព័ន្ធអនុវត្តការជួញដូរ XAUUSD Scalping ស្វ័យប្រវត្តិ" },
+        { "en": "Built-in risk & lot size management", "kh": "ការគ្រប់គ្រងហានិភ័យ និងទំហំ Lot ដោយស្វ័យប្រវត្តិ" },
+        { "en": "Automated Stop-Loss and Take-Profit protection", "kh": "ការកំណត់ Stop-Loss និង Take-Profit ស្វ័យប្រវត្តិ" }
+      ],
+      "technologies": ["MetaTrader 5", "MQL5", "Risk Management", "XAUUSD"],
+      "image": "/images/projects/gold-ea.svg",
+      "github": "",
+      "demo": ""
+    },
+    {
+      "id": 5,
+      "slug": "youth-cambodia-platform",
+      "category": "Frontend",
+      "year": "2025",
+      "featured": false,
+      "title": {
+        "en": "Youth Cambodia Platform",
+        "kh": "វេទិកាយុវជនកម្ពុជា (Youth Cambodia)"
+      },
+      "role": {
+        "en": "Frontend Developer",
+        "kh": "អ្នកអភិវឌ្ឍន៍ Frontend"
+      },
+      "description": {
+        "en": "A community-driven web platform supporting youth in Cambodia with access to events, educational resources, volunteer opportunities, and networking spaces.",
+        "kh": "វេទិកាគេហទំព័រសហគមន៍សម្រាប់គាំទ្រយុវជនកម្ពុជា ដោយផ្តល់ព័ត៌មានអំពីព្រឹត្តិការណ៍ ធនធានអប់រំ ឱកាសស្ម័គ្រចិត្ត និងការភ្ជាប់ទំនាក់ទំនង។"
+      },
+      "details": {
+        "en": "Built a responsive community interface highlighting youth programs, upcoming events, educational articles, and volunteer registration flows.",
+        "kh": "បានបង្កើតគេហទំព័រឆ្លើយតបគ្រប់ឧបករណ៍ ដែលបង្ហាញកម្មវិធីយុវជន ព្រឹត្តិការណ៍ អត្ថបទអប់រំ និងឱកាសការងារស្ម័គ្រចិត្ត។"
+      },
+      "highlights": [
+        { "en": "Responsive community layout for desktop & mobile", "kh": "ការរចនាឆ្លើយតបគ្រប់ទំហំអេក្រង់" },
+        { "en": "Events, volunteer & educational sections", "kh": "ផ្នែកព្រឹត្តិការណ៍ ការស្ម័គ្រចិត្ត និងការអប់រំ" }
+      ],
+      "technologies": ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
+      "image": "/src/assets/images/youth.png",
+      "github": "",
+      "demo": "https://for-youth-cambodia.netlify.app/"
+    },
+    {
+      "id": 6,
+      "slug": "sys-topup-clone",
+      "category": "Frontend",
+      "year": "2025",
+      "featured": false,
+      "title": {
+        "en": "Sys-TopUp Platform UI",
+        "kh": "គេហទំព័របញ្ចូលទឹកប្រាក់ហ្គេម Sys-TopUp"
+      },
+      "role": {
+        "en": "Frontend Developer",
+        "kh": "អ្នកអភិវឌ្ឍន៍ Frontend"
+      },
+      "description": {
+        "en": "Fast, clean digital top-up interface focused on quick package selection, intuitive checkout steps, and responsive mobile usability.",
+        "kh": "ចំណុចប្រទាក់គេហទំព័របញ្ចូលទឹកប្រាក់ហ្គេម ដែលផ្តោតលើភាពរហ័ស ការជ្រើសរើសកញ្ចប់ងាយស្រួល និងបទពិសោធន៍ប្រើប្រាស់លើទូរស័ព្ទ។"
+      },
+      "details": {
+        "en": "Implemented a modern digital game top-up frontend focusing on speed, clear package pricing cards, and streamlined user checkout steps.",
+        "kh": "បានបង្កើតគេហទំព័រ Frontend សម្រាប់ការបញ្ចូលទឹកប្រាក់ហ្គេម ដោយផ្តោតលើល្បឿន ភាពច្បាស់លាស់នៃកញ្ចប់សេវាកម្ម និងភាពងាយស្រួលប្រើប្រាស់។"
+      },
+      "highlights": [
+        { "en": "Clean game catalog & package selector", "kh": "តារាងហ្គេម និងការជ្រើសរើសកញ្ចប់ស្អាត" },
+        { "en": "Mobile-first responsive design", "kh": "ការរចនាអាទិភាពសម្រាប់ទូរស័ព្ទ" }
+      ],
+      "technologies": ["HTML5", "CSS3", "JavaScript"],
+      "image": "/src/assets/images/systopup.png",
+      "github": "",
+      "demo": "https://sys-topup.netlify.app/"
+    },
+    {
+      "id": 7,
+      "slug": "tour-trips-booking",
+      "category": "Frontend",
+      "year": "2025",
+      "featured": false,
+      "title": {
+        "en": "Tour Trips Booking System",
+        "kh": "ប្រព័ន្ធកក់ដំណើរកម្សាន្ត Tour Trips"
+      },
+      "role": {
+        "en": "Frontend Developer",
+        "kh": "អ្នកអភិវឌ្ឍន៍ Frontend"
+      },
+      "description": {
+        "en": "Travel web application allowing visitors to explore tour packages, view destination highlights, compare pricing, and submit trip bookings.",
+        "kh": "កម្មវិធីគេហទំព័រទេសចរណ៍សម្រាប់ស្វែងរកកញ្ចប់ដំណើរកម្សាន្ត មើលទីតាំងទេសចរណ៍ តម្លៃ និងកក់ដំណើរកម្សាន្តយ៉ាងងាយស្រួល។"
+      },
+      "details": {
+        "en": "Designed an engaging travel browsing experience with curated destination cards, pricing clarity, and responsive trip inquiry flows.",
+        "kh": "បានរចនាគេហទំព័រទេសចរណ៍ដែលបង្ហាញគោលដៅលេចធ្លោ កញ្ចប់តម្លៃ និងទម្រង់កក់ដំណើរកម្សាន្ត។"
+      },
+      "highlights": [
+        { "en": "Destination showcase & tour pricing cards", "kh": "ការបង្ហាញទីតាំងទេសចរណ៍ និងកញ្ចប់តម្លៃ" },
+        { "en": "Responsive booking layout", "kh": "ទម្រង់កក់ដំណើរកម្សាន្តឆ្លើយតបគ្រប់អេក្រង់" }
+      ],
+      "technologies": ["HTML5", "CSS3", "JavaScript"],
+      "image": "/src/assets/images/tour.png",
+      "github": "",
+      "demo": "https://tour-trip-assignment-web.netlify.app/"
+    }
+  ]
+}

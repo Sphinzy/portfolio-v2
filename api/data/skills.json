@@ -1,0 +1,144 @@
+{
+  "categories": [
+    {
+      "id": "frontend",
+      "title": {
+        "en": "Frontend Development",
+        "kh": "ការអភិវឌ្ឍន៍ Frontend"
+      },
+      "items": [
+        {
+          "name": "HTML5",
+          "level": 92,
+          "note": {
+            "en": "Semantic & accessible markup",
+            "kh": "កូដមានរចនាសម្ព័ន្ធច្បាស់លាស់"
+          }
+        },
+        {
+          "name": "CSS3",
+          "level": 90,
+          "note": {
+            "en": "Responsive layouts & modern UI",
+            "kh": "ការរចនាឆ្លើយតបគ្រប់អេក្រង់"
+          }
+        },
+        {
+          "name": "JavaScript",
+          "level": 86,
+          "note": {
+            "en": "ES6+, async flows & DOM",
+            "kh": "ES6+ និងការគ្រប់គ្រងទិន្នន័យ"
+          }
+        },
+        {
+          "name": "Vue.js",
+          "level": 88,
+          "note": {
+            "en": "Composition API, Router & Pinia",
+            "kh": "Composition API, Router និង Pinia"
+          }
+        },
+        {
+          "name": "Tailwind CSS",
+          "level": 85,
+          "note": {
+            "en": "Utility-first design systems",
+            "kh": "រចនារហ័ស និងមានស្តង់ដារ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "title": {
+        "en": "Backend & APIs",
+        "kh": "ផ្នែក Backend និង API"
+      },
+      "items": [
+        {
+          "name": "Node.js",
+          "level": 82,
+          "note": {
+            "en": "Server-side runtime & tooling",
+            "kh": "ដំណើរការប្រព័ន្ធខាងក្រោយ"
+          }
+        },
+        {
+          "name": "Express.js",
+          "level": 82,
+          "note": {
+            "en": "Middleware, auth & routing",
+            "kh": "ការគ្រប់គ្រង Route និងសុវត្ថិភាព"
+          }
+        },
+        {
+          "name": "RESTful API Development",
+          "level": 84,
+          "note": {
+            "en": "Structured CRUD & JSON APIs",
+            "kh": "ការរចនា API តាមស្តង់ដារ REST"
+          }
+        }
+      ]
+    },
+    {
+      "id": "database",
+      "title": {
+        "en": "Database",
+        "kh": "មូលដ្ឋានទិន្នន័យ"
+      },
+      "items": [
+        {
+          "name": "MySQL",
+          "level": 84,
+          "note": {
+            "en": "Schema design, joins & queries",
+            "kh": "ការរចនាតារាង និងទំនាក់ទំនងទិន្នន័យ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": {
+        "en": "Tools & Workflow",
+        "kh": "ឧបករណ៍ និងលំហូរការងារ"
+      },
+      "items": [
+        {
+          "name": "Git",
+          "level": 85,
+          "note": {
+            "en": "Branching & version control",
+            "kh": "ការគ្រប់គ្រងកំណែកូដ"
+          }
+        },
+        {
+          "name": "GitHub",
+          "level": 85,
+          "note": {
+            "en": "Team collaboration & PRs",
+            "kh": "ការសហការជាក្រុមលើកូដ"
+          }
+        },
+        {
+          "name": "VS Code",
+          "level": 90,
+          "note": {
+            "en": "Primary development workspace",
+            "kh": "កម្មវិធីសរសេរកូដចម្បង"
+          }
+        },
+        {
+          "name": "Postman",
+          "level": 84,
+          "note": {
+            "en": "API testing & debugging",
+            "kh": "ការសាកល្បង និងពិនិត្យ API"
+          }
+        }
+      ]
+    }
+  ]
+}

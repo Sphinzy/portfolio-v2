@@ -1,0 +1,124 @@
+{
+  "experiences": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Full Stack & Backend Developer",
+        "kh": "អ្នកអភិវឌ្ឍន៍ Full Stack និង Backend"
+      },
+      "company": {
+        "en": "Teamwork & University Projects",
+        "kh": "គម្រោងក្រុម និងគម្រោងសាកលវិទ្យាល័យ"
+      },
+      "period": {
+        "en": "2026 — Present",
+        "kh": "២០២៦ — បច្ចុប្បន្ន"
+      },
+      "type": {
+        "en": "Academic & Team Experience",
+        "kh": "បទពិសោធន៍សិក្សា និងក្រុម"
+      },
+      "description": {
+        "en": "Developed backend applications and RESTful APIs using Express and Node.js. Worked with authentication, database relationships, CRUD operations, API integration, and MySQL database management.",
+        "kh": "បានអភិវឌ្ឍកម្មវិធី Backend និង RESTful API ដោយប្រើប្រាស់ Node.js និង Express.js រួមមានប្រព័ន្ធផ្ទៀងផ្ទាត់អត្តសញ្ញាណ ទំនាក់ទំនងមូលដ្ឋានទិន្នន័យ ប្រតិបត្តិការ CRUD ការភ្ជាប់ API និងការគ្រប់គ្រង MySQL។"
+      },
+      "tags": ["Node.js", "Express.js", "REST API", "MySQL", "Vue.js"]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Web Design & Full Stack Trainee",
+        "kh": "សិក្ខាកាមផ្នែករចនា និងអភិវឌ្ឍន៍គេហទំព័រ Full Stack"
+      },
+      "company": {
+        "en": "ANT Technology Training Center",
+        "kh": "មជ្ឈមណ្ឌលបណ្តុះបណ្តាលបច្ចេកវិទ្យា ANT"
+      },
+      "period": {
+        "en": "2025 — 2026",
+        "kh": "២០២៥ — ២០២៦"
+      },
+      "type": {
+        "en": "Practical Training Program",
+        "kh": "កម្មវិធីបណ្តុះបណ្តាលជាក់ស្តែង"
+      },
+      "description": {
+        "en": "Completed intensive Web Design and Full Stack Web Development training, building collaborative team projects such as Sahakka with Vue.js, REST APIs, and relational databases.",
+        "kh": "បានបញ្ចប់វគ្គបណ្តុះបណ្តាល Web Design និង Full Stack Web Development ដោយបានបង្កើតគម្រោងសហការជាក្រុមដូចជា Sahakka ជាមួយ Vue.js, REST API និងមូលដ្ឋានទិន្នន័យ។"
+      },
+      "tags": ["Web Design", "Vue.js", "Tailwind CSS", "Full Stack"]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Database Designer",
+        "kh": "អ្នករចនាមូលដ្ឋានទិន្នន័យ"
+      },
+      "company": {
+        "en": "Academic Project",
+        "kh": "គម្រោងសិក្សាសាកលវិទ្យាល័យ"
+      },
+      "period": {
+        "en": "2025",
+        "kh": "២០២៥"
+      },
+      "type": {
+        "en": "Academic Experience",
+        "kh": "បទពិសោធន៍សិក្សា"
+      },
+      "description": {
+        "en": "Designed and implemented relational database schemas using MySQL and Microsoft Access, including invoice, inventory, and restaurant management systems.",
+        "kh": "បានរចនា និងអនុវត្តរចនាសម្ព័ន្ធមូលដ្ឋានទិន្នន័យដោយប្រើ MySQL និង Microsoft Access រួមមានប្រព័ន្ធវិក្កយបត្រ ស្តុកទំនិញ និងប្រព័ន្ធគ្រប់គ្រងភោជនីយដ្ឋាន។"
+      },
+      "tags": ["MySQL", "MS Access", "SQL", "Database Design"]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "Python Developer",
+        "kh": "អ្នកអភិវឌ្ឍន៍កម្មវិធី Python"
+      },
+      "company": {
+        "en": "University Project",
+        "kh": "គម្រោងសាកលវិទ្យាល័យ"
+      },
+      "period": {
+        "en": "2025",
+        "kh": "២០២៥"
+      },
+      "type": {
+        "en": "Academic Experience",
+        "kh": "បទពិសោធន៍សិក្សា"
+      },
+      "description": {
+        "en": "Developed menu-driven console applications with structured file handling, JSON persistence, logging, and modular programming principles.",
+        "kh": "បានអភិវឌ្ឍកម្មវិធី Console ដោយមានការគ្រប់គ្រងឯកសារ ការរក្សាទុកទិន្នន័យ JSON ការកត់ត្រា និងការរៀបចំកូដតាមម៉ូឌុល។"
+      },
+      "tags": ["Python", "JSON", "CLI App"]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Frontend Developer",
+        "kh": "អ្នកអភិវឌ្ឍន៍ Frontend"
+      },
+      "company": {
+        "en": "Personal & Study Projects",
+        "kh": "គម្រោងផ្ទាល់ខ្លួន និងការសិក្សា"
+      },
+      "period": {
+        "en": "2024 — Present",
+        "kh": "២០២៤ — បច្ចុប្បន្ន"
+      },
+      "type": {
+        "en": "Project Experience",
+        "kh": "បទពិសោធន៍គម្រោង"
+      },
+      "description": {
+        "en": "Built responsive websites using HTML5, CSS3, Tailwind CSS, Bootstrap, JavaScript, and Vue.js, including community platforms, game top-up interfaces, tour booking sites, and personal portfolios.",
+        "kh": "បានបង្កើតគេហទំព័រឆ្លើយតបគ្រប់អេក្រង់ដោយប្រើ HTML5, CSS3, Tailwind CSS, Bootstrap, JavaScript និង Vue.js រួមមានវេទិកាសហគមន៍ គេហទំព័របញ្ចូលទឹកប្រាក់ហ្គេម និងគេហទំព័រកក់ដំណើរកម្សាន្ត។"
+      },
+      "tags": ["HTML5", "CSS3", "JavaScript", "Vue.js", "Tailwind CSS"]
+    }
+  ]
+}

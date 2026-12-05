@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1326" />
+      <stop offset="100%" stop-color="#172042" />
+    </linearGradient>
+    <linearGradient id="acc1" x1="160" y1="120" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)" />
+  <circle cx="670" cy="95" r="140" fill="#22d3ee" opacity="0.1" />
+  <circle cx="140" cy="410" r="160" fill="#6366f1" opacity="0.14" />
+  <rect x="130" y="95" width="540" height="310" rx="22" fill="#0f172a" stroke="rgba(148,163,184,0.28)" stroke-width="2" />
+  <rect x="165" y="132" width="210" height="24" rx="8" fill="url(#acc1)" opacity="0.85" />
+  <rect x="165" y="178" width="145" height="90" rx="14" fill="rgba(34,211,238,0.12)" stroke="rgba(34,211,238,0.4)" />
+  <rect x="330" y="178" width="145" height="90" rx="14" fill="rgba(99,102,241,0.14)" stroke="rgba(99,102,241,0.4)" />
+  <rect x="495" y="178" width="140" height="90" rx="14" fill="rgba(168,85,247,0.14)" stroke="rgba(168,85,247,0.4)" />
+  <rect x="165" y="290" width="470" height="16" rx="8" fill="rgba(148,163,184,0.22)" />
+  <rect x="165" y="322" width="380" height="16" rx="8" fill="rgba(148,163,184,0.14)" />
+  <rect x="165" y="354" width="290" height="16" rx="8" fill="rgba(34,211,238,0.35)" />
+  <text x="165" y="70" fill="#94a3b8" font-family="Poppins, sans-serif" font-size="18" font-weight="600" letter-spacing="2">POS · INVENTORY · MYSQL</text>
+</svg>

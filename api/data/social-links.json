@@ -1,0 +1,41 @@
+{
+  "email": {
+    "address": "chumsatsya2703@gmail.com",
+    "isPlaceholder": false
+  },
+  "links": [
+    {
+      "id": "github",
+      "name": {
+        "en": "GitHub",
+        "kh": "GitHub"
+      },
+      "handle": "github.com/Sphinzy",
+      "url": "https://github.com/Sphinzy",
+      "icon": "Github",
+      "isPlaceholder": false
+    },
+    {
+      "id": "linkedin",
+      "name": {
+        "en": "LinkedIn",
+        "kh": "LinkedIn"
+      },
+      "handle": "Chum Satsya",
+      "url": "https://www.linkedin.com/in/chum-satsya-5b04a5421",
+      "icon": "Linkedin",
+      "isPlaceholder": false
+    },
+    {
+      "id": "telegram",
+      "name": {
+        "en": "Telegram",
+        "kh": "Telegram"
+      },
+      "handle": "@sy_ama27",
+      "url": "https://t.me/sy_ama27",
+      "icon": "Send",
+      "isPlaceholder": false
+    }
+  ]
+}

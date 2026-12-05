@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" fill="none">
+  <defs>
+    <linearGradient id="cbg3" x1="0" y1="0" x2="900" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#191638" />
+    </linearGradient>
+    <linearGradient id="caccent3" x1="100" y1="100" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" fill="url(#cbg3)" />
+  <rect x="28" y="28" width="844" height="564" rx="22" stroke="url(#caccent3)" stroke-width="2.5" fill="rgba(15,23,42,0.72)" />
+  <rect x="44" y="44" width="812" height="532" rx="16" stroke="rgba(148,163,184,0.22)" stroke-width="1" />
+  <text x="450" y="118" text-anchor="middle" fill="#c084fc" font-family="Poppins, sans-serif" font-size="16" font-weight="600" letter-spacing="4">ACADEMIC TRANSCRIPT</text>
+  <text x="450" y="185" text-anchor="middle" fill="#94a3b8" font-family="Poppins, sans-serif" font-size="18">Awarded to</text>
+  <text x="450" y="252" text-anchor="middle" fill="#f8fafc" font-family="Poppins, sans-serif" font-size="44" font-weight="700">Chum Satsya</text>
+  <line x1="250" y1="274" x2="650" y2="274" stroke="url(#caccent3)" stroke-width="2" />
+  <text x="450" y="328" text-anchor="middle" fill="#cbd5e1" font-family="Poppins, sans-serif" font-size="19">for completing coursework in</text>
+  <text x="450" y="382" text-anchor="middle" fill="#e9d5ff" font-family="Poppins, sans-serif" font-size="28" font-weight="600">Web Design Training Program</text>
+  <text x="450" y="446" text-anchor="middle" fill="#94a3b8" font-family="Poppins, sans-serif" font-size="18">ANT Technology Training Center</text>
+  <text x="450" y="518" text-anchor="middle" fill="#c084fc" font-family="Poppins, sans-serif" font-size="16" font-weight="600">Issued: 14 October 2025</text>
+</svg>
