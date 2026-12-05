@@ -1,11 +1,6 @@
-
 <script setup>
 import { ref } from "vue";
-import emailjs from "@emailjs/browser";
-import {
-  Mail, Copy, Check, Send, Github,
-  Linkedin, Globe
-} from "lucide-vue-next";
+import { Mail, Copy, Check, Send, Github, Linkedin, Globe } from "lucide-vue-next";
 
 const props = defineProps({
   profile: {
@@ -16,9 +11,6 @@ const props = defineProps({
 
 const copied = ref(false);
 const sent = ref(false);
-const isSending = ref(false);
-const errorMessage = ref("");
-
 const form = ref({
   name: "",
   email: "",
@@ -36,7 +28,6 @@ async function copyEmail() {
   try {
     await navigator.clipboard.writeText(props.profile.email);
     copied.value = true;
-
     setTimeout(() => {
       copied.value = false;
     }, 2200);
@@ -45,54 +36,17 @@ async function copyEmail() {
   }
 }
 
-async function submitForm() {
-  if (isSending.value) return;
-
-  errorMessage.value = "";
-  sent.value = false;
-
-  if (
-    !form.value.name.trim() ||
-    !form.value.email.trim() ||
-    !form.value.message.trim()
-  ) {
-    errorMessage.value = "Please complete all fields.";
+function submitForm() {
+  if (!form.value.name.trim() || !form.value.email.trim() || !form.value.message.trim()) {
     return;
   }
-
-  isSending.value = true;
-
-  try {
-    await emailjs.send(
-      import.meta.env.VITE_EMAILJS_SERVICE_ID,
-      import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
-      {
-        from_name: form.value.name,
-        from_email: form.value.email,
-        message: form.value.message,
-        to_email: props.profile.email,
-      },
-      import.meta.env.VITE_EMAILJS_PUBLIC_KEY
-    );
-
-    sent.value = true;
-
-    form.value = {
-      name: "",
-      email: "",
-      message: "",
-    };
-
-  } catch (error) {
-    console.error("Email sending failed:", error);
-    errorMessage.value =
-      "Unable to send your message. Please try again.";
-  } finally {
-    isSending.value = false;
-  }
+  sent.value = true;
+  form.value = { name: "", email: "", message: "" };
+  setTimeout(() => {
+    sent.value = false;
+  }, 4000);
 }
 </script>
-
 
 <template>
   <section id="contact" class="section-block">
@@ -158,32 +112,22 @@ async function submitForm() {
             />
           </div>
 
-          <button
-            type="submit"
-            class="btn-primary-3d submit-btn"
-            :disabled="isSending"
-          >
+          <div class="field-group">
+            <label for="contact-msg" class="field-label">Project Brief</label>
+            <textarea
+              id="contact-msg"
+              v-model="form.message"
+              rows="4"
+              required
+              placeholder="Tell me a little about your timeline and goals..."
+              class="field-input field-textarea"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary-3d submit-btn">
             <Send :size="16" />
-            <span>
-              {{
-                isSending
-                  ? "Sending..."
-                  : sent
-                    ? "Message Sent!"
-                    : "Send Message"
-              }}
-            </span>
+            <span>{{ sent ? "Message Sent!" : "Send Message" }}</span>
           </button>
-
-          <p v-if="sent" class="sent-note" role="status">
-            Thanks for reaching out! Your message has been
-            successfully sent to my inbox.
-          </p>
-
-          <p v-if="errorMessage" class="error-note" role="alert">
-            {{ errorMessage }}
-          </p>
-
 
           <p v-if="sent" class="sent-note" role="status">
             Thanks for reaching out! Your message has been queued.

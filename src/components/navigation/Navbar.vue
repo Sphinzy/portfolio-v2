@@ -4,7 +4,7 @@ import { RouterLink, useRoute } from "vue-router";
 import { Sun, Moon, Menu, X, Box, Languages } from "lucide-vue-next";
 import { useTheme } from "@/composables/useTheme";
 import { useLanguage } from "@/composables/useLanguage";
-
+import logo from "@/assets/images/logo.png";
 const props = defineProps({
   brand: {
     type: String,
@@ -50,7 +50,7 @@ function closeMobile() {
     <nav class="nav-pill glass-panel" aria-label="Main navigation">
       <RouterLink to="/" class="brand-link" @click="closeMobile">
         <span class="brand-icon">
-          <Box :size="18" />
+          <img :src="logo" class="brand-logo" alt="Logo" />
         </span>
         <span class="font-display">
           {{ brandMain }}<span v-if="brandExt" class="brand-ext">{{ brandExt }}</span>
@@ -211,7 +211,13 @@ function closeMobile() {
   background: #1b90a7;
   color: #ffffff;
 }
-
+.brand-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 10px;
+}
 .nav-links {
   display: flex;
   align-items: center;
