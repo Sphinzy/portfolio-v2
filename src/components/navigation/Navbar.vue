@@ -1,10 +1,11 @@
 <script setup>
-import { ref, computed } from "vue";
+import { ref, computed, watch } from "vue";
 import { RouterLink, useRoute } from "vue-router";
-import { Sun, Moon, Menu, X, Box, Languages } from "lucide-vue-next";
+import { Sun, Moon, Menu, X, Languages } from "lucide-vue-next";
 import { useTheme } from "@/composables/useTheme";
 import { useLanguage } from "@/composables/useLanguage";
 import logo from "@/assets/images/logo.PNG";
+
 const props = defineProps({
   brand: {
     type: String,
@@ -43,6 +44,13 @@ function isRouteActive(to) {
 function closeMobile() {
   mobileOpen.value = false;
 }
+
+watch(
+  () => route.path,
+  () => {
+    mobileOpen.value = false;
+  }
+);
 </script>
 
 <template>
@@ -52,7 +60,7 @@ function closeMobile() {
         <span class="brand-icon">
           <img :src="logo" class="brand-logo" alt="Logo" />
         </span>
-        <span class="font-display">
+        <span class="brand-text">
           {{ brandMain }}<span v-if="brandExt" class="brand-ext">{{ brandExt }}</span>
         </span>
       </RouterLink>
@@ -74,7 +82,7 @@ function closeMobile() {
         <div class="lang-switch" role="group" aria-label="Language switcher">
           <button
             type="button"
-            class="lang-btn"
+            class="lang-btn lang-btn-en"
             :class="{ active: lang === 'en' }"
             :aria-label="t('nav.switchToEn')"
             @click="setLanguage('en')"
@@ -84,7 +92,7 @@ function closeMobile() {
           <span class="lang-divider" aria-hidden="true">|</span>
           <button
             type="button"
-            class="lang-btn"
+            class="lang-btn lang-btn-kh"
             :class="{ active: lang === 'kh' }"
             :aria-label="t('nav.switchToKh')"
             @click="setLanguage('kh')"
@@ -139,16 +147,16 @@ function closeMobile() {
           <div class="lang-switch">
             <button
               type="button"
-              class="lang-btn"
+              class="lang-btn lang-btn-en"
               :class="{ active: lang === 'en' }"
               @click="setLanguage('en')"
             >
-              en
+              EN
             </button>
             <span class="lang-divider" aria-hidden="true">|</span>
             <button
               type="button"
-              class="lang-btn"
+              class="lang-btn lang-btn-kh"
               :class="{ active: lang === 'kh' }"
               @click="setLanguage('kh')"
             >
@@ -191,10 +199,16 @@ function closeMobile() {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
+  font-family: var(--font-en);
   font-weight: 700;
   font-size: 0.98rem;
   letter-spacing: 0.03em;
   white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  font-family: var(--font-en);
 }
 
 .brand-ext {
@@ -210,7 +224,9 @@ function closeMobile() {
   border-radius: 10px;
   background: #1b90a7;
   color: #ffffff;
+  flex-shrink: 0;
 }
+
 .brand-logo {
   width: 100%;
   height: 100%;
@@ -218,6 +234,7 @@ function closeMobile() {
   display: block;
   border-radius: 10px;
 }
+
 .nav-links {
   display: flex;
   align-items: center;
@@ -264,14 +281,15 @@ function closeMobile() {
 .nav-actions {
   display: flex;
   align-items: center;
-  gap: 0.55rem;
+  gap: 0.5rem;
+  flex-shrink: 0;
 }
 
 .lang-switch {
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
-  padding: 0.25rem 0.45rem;
+  gap: 0.3rem;
+  padding: 0.2rem 0.35rem;
 }
 
 .lang-btn {
@@ -280,21 +298,28 @@ function closeMobile() {
   color: var(--text-secondary);
   font-size: 0.84rem;
   font-weight: 600;
+  line-height: 1.2;
   padding: 0.15rem 0.25rem;
   cursor: pointer;
   transition: color 0.2s ease;
 }
 
-.lang-btn:hover {
-  color: #1b90a7;
+.lang-btn-en {
+  font-family: var(--font-en) !important;
 }
 
+.lang-btn-kh {
+  font-family: var(--font-kh) !important;
+}
+
+.lang-btn:hover,
 .lang-btn.active {
   color: #1b90a7;
 }
 
 .lang-divider {
   color: var(--text-muted);
+  font-family: var(--font-en);
   font-size: 0.82rem;
   user-select: none;
 }
@@ -310,6 +335,7 @@ function closeMobile() {
   background: transparent;
   color: var(--text-primary);
   cursor: pointer;
+  flex-shrink: 0;
   transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
@@ -403,9 +429,37 @@ function closeMobile() {
   }
 }
 
-@media (max-width: 480px) {
-  .nav-pill .lang-switch {
-    display: none;
+@media (max-width: 640px) {
+  .nav-wrapper {
+    top: 0.75rem;
+    padding: 0 0.75rem;
+  }
+  .nav-pill {
+    padding: 0.48rem 0.6rem 0.48rem 0.8rem;
+    gap: 0.45rem;
+  }
+  .brand-link {
+    font-size: 0.9rem;
+    gap: 0.42rem;
+  }
+  .brand-icon {
+    width: 28px;
+    height: 28px;
+  }
+  .nav-actions {
+    gap: 0.32rem;
+  }
+  .lang-switch {
+    gap: 0.2rem;
+    padding: 0.15rem 0.2rem;
+  }
+  .lang-btn {
+    font-size: 0.78rem;
+    padding: 0.12rem 0.2rem;
+  }
+  .icon-btn {
+    width: 34px;
+    height: 34px;
   }
 }
 </style>

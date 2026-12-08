@@ -92,6 +92,7 @@ const filteredProjects = computed(() => {
   gap: 0.35rem;
   padding: 0.35rem;
   border-radius: 999px;
+  max-width: 100%;
 }
 
 .filter-btn {
@@ -102,6 +103,8 @@ const filteredProjects = computed(() => {
   color: var(--text-secondary);
   font-size: 0.85rem;
   font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
@@ -128,6 +131,28 @@ const filteredProjects = computed(() => {
 }
 
 @media (max-width: 640px) {
+  .section-header {
+    gap: 1.15rem;
+    margin-bottom: 1.75rem;
+  }
+  .filter-bar {
+    display: flex;
+    flex-wrap: nowrap;
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .filter-bar::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+  .filter-btn {
+    padding: 0.42rem 0.85rem;
+    font-size: 0.82rem;
+  }
   .projects-grid {
     grid-template-columns: 1fr;
   }

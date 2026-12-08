@@ -26,16 +26,20 @@
   --font-mono: var(--font-sans);
 }
 
-[data-lang="en"] {
+[data-lang="en"],
+[data-lang="en"] body {
   --font-display: var(--font-en);
   --font-sans: var(--font-en);
   --font-mono: var(--font-en);
+  font-family: var(--font-en);
 }
 
-[data-lang="kh"] {
+[data-lang="kh"],
+[data-lang="kh"] body {
   --font-display: var(--font-kh);
   --font-sans: var(--font-kh);
   --font-mono: var(--font-kh);
+  font-family: var(--font-kh);
 }
 
 [data-lang="kh"] body {
@@ -78,6 +82,8 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 body {
@@ -86,8 +92,17 @@ body {
   font-family: var(--font-sans);
   line-height: 1.6;
   overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   transition: background-color 0.35s ease, color 0.35s ease;
   -webkit-font-smoothing: antialiased;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 h1,
@@ -272,6 +287,12 @@ img {
 .page-fade-leave-to {
   opacity: 0;
   transform: translateY(-6px);
+}
+
+@media (max-width: 640px) {
+  .page-section {
+    padding: 6rem 0 3.5rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -30,7 +30,6 @@ const errors = ref({});
 const form = ref({
   name: "",
   email: "",
-  subject: "",
   message: "",
 });
 
@@ -70,10 +69,6 @@ function validate() {
     nextErrors.email = t("contact.form.errEmail");
   }
 
-  if (!form.value.subject.trim()) {
-    nextErrors.subject = t("contact.form.errSubject");
-  }
-
   if (form.value.message.trim().length < 10) {
     nextErrors.message = t("contact.form.errMessage");
   }
@@ -97,7 +92,6 @@ async function submitForm() {
       {
         from_name: form.value.name.trim(),
         from_email: form.value.email.trim(),
-        subject: form.value.subject.trim(),
         message: form.value.message.trim(),
         to_email: socialData.value?.email?.address,
       },
@@ -109,7 +103,6 @@ async function submitForm() {
     form.value = {
       name: "",
       email: "",
-      subject: "",
       message: "",
     };
 
