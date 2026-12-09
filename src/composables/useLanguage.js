@@ -111,7 +111,8 @@ const messages = {
       notFoundTitle: "Page Not Found",
       notFoundDesc: "The route you visited does not exist.",
       goHome: "Return Home",
-      footerCredit: "Built with Vue 3 · Three.js · JSON Data",
+      footerCopyright: "© 2026 Chum Satsya. All Rights Reserved.",
+      footerCredit: "Designed & Developed by Chum Satsya.",
     },
     meta: {
       homeTitle: "Chum Satsya — Web Developer & Full Stack Developer",
@@ -239,7 +240,8 @@ const messages = {
       notFoundTitle: "រកមិនឃើញទំព័រ",
       notFoundDesc: "តំណភ្ជាប់ដែលអ្នកបានបើកមិនមាននៅក្នុងគេហទំព័រនេះទេ។",
       goHome: "ត្រឡប់ទៅទំព័រដើម",
-      footerCredit: "បង្កើតដោយ Vue 3 · Three.js · JSON Data",
+      footerCopyright: "© ២០២៦ Chum Satsya រក្សាសិទ្ធិគ្រប់យ៉ាង។",
+      footerCredit: "រចនា និងអភិវឌ្ឍដោយ Chum Satsya។",
     },
     meta: {
       homeTitle: "ជុំ សត្យា — អ្នកអភិវឌ្ឍន៍គេហទំព័រ និង Full Stack",

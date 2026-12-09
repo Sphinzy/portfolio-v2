@@ -7,7 +7,7 @@ import { useLanguage } from "@/composables/useLanguage";
 import { useJsonResource } from "@/services/dataService";
 
 const { theme } = useTheme();
-const { pick, t } = useLanguage();
+const { t } = useLanguage();
 const { data: profile } = useJsonResource("profile.json");
 </script>
 
@@ -40,10 +40,7 @@ const { data: profile } = useJsonResource("profile.json");
 
     <footer class="portfolio-footer">
       <div class="container-portfolio footer-inner">
-        <span>
-          © {{ new Date().getFullYear() }}
-          {{ profile ? pick(profile.name) : "Chum Satsya" }}
-        </span>
+        <span>{{ t("common.footerCopyright") }}</span>
         <span class="footer-note font-mono">{{ t("common.footerCredit") }}</span>
       </div>
     </footer>
